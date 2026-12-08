@@ -4,10 +4,11 @@
 
 # 👋 Hi, I'm Rupok Hossain Siam
 
-💻 Frontend Developer (Learning & Growing)  
-🚀 React.js | Next.js | Tailwind CSS  
+💻 Full Stack Developer
+🚀 Next.js | Node.js | TypeScript | Prisma | PostgreSQL
 
-I'm a Frontend Developer passionate about building modern, responsive, and scalable web applications. Currently expanding my expertise in Backend Development with Node.js, Express, PostgreSQL, and Prisma while continuously improving my React and Next.js skills.
+I'm a Full Stack Developer building end-to-end web applications — REST APIs, authentication, payments and multi-vendor commerce — from database and API to a fast, responsive UI. I work with AI models and agents in my day-to-day development.
+
 
 ---
 
