@@ -19,6 +19,24 @@ I'm a Full Stack Developer building end-to-end web applications — REST APIs, a
 
 ---
 
+
+## 🚀 Featured Projects
+
+### 🔧 [FixItNow](https://fixitnow-frontend-lilac.vercel.app/) — Home Service Marketplace
+Customers book verified technicians for plumbing, electrical, cleaning and HVAC. Role-based platform with Customer, Technician and Admin flows.
+**Stack:** Next.js · Node.js · Express · Prisma · PostgreSQL
+🔗 [Live Demo](https://fixitnow-frontend-lilac.vercel.app/) · [Frontend](https://github.com/Rupokhossain/fixitnow-frontend) · [Backend](https://github.com/Rupokhossain/fixitnow-backend)
+
+### 🛒 BSB — Full-Stack Web App
+[BSB কী করে, এক লাইনে]
+**Stack:** Next.js · Node.js · Prisma · PostgreSQL
+🔗 [Live](BSB_LIVE_LINK) · [Frontend](https://github.com/Rupokhossain/bsb-nextjs) · [Backend](https://github.com/Rupokhossain/bsb-backend)
+
+### 🏬 [Multi-Vendor Commerce API](https://github.com/Rupokhossain/multi-vendor-Backend)
+[এই backend কী কী করে, যেমন vendor management, orders, payments ইত্যাদি, যেটা সত্যিই আছে সেটাই লেখো]
+**Stack:** [তোমার stack]
+
+
 ## 📌 Current Focus
 - 🤖 Building full-stack applications with AI-assisted development using Claude Code, ChatGPT and Antigravity
 - 🏗️ Designing clean, scalable REST APIs with Node.js, Express, PostgreSQL and Prisma
