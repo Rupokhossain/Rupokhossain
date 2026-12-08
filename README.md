@@ -20,11 +20,11 @@ I'm a Full Stack Developer building end-to-end web applications — REST APIs, a
 ---
 
 ## 📌 Current Focus
-- 🚀 Learning **Next.js App Router**
-- 🏗️ Building Full Stack Applications with **Express & PostgreSQL**
-- 💎 Exploring **Prisma ORM**
-- 🟦 Improving **TypeScript** skills
-- 🏗️ Practicing **Clean Architecture**
+- 🤖 Building full-stack applications with AI-assisted development using Claude Code, ChatGPT and Antigravity
+- 🏗️ Designing clean, scalable REST APIs with Node.js, Express, PostgreSQL and Prisma
+- ⚡ Building practical automations with n8n and AI agents in my current SaaS project
+- 🚀 Shipping and deploying production apps on VPS and cPanel
+- 🎯 Turning client requirements into complete, production-ready products
 
 ---
 
