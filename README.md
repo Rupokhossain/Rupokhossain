@@ -27,14 +27,19 @@ Customers book verified technicians for plumbing, electrical, cleaning and HVAC.
 **Stack:** Next.js · Node.js · Express · Prisma · PostgreSQL
 🔗 [Live Demo](https://fixitnow-frontend-lilac.vercel.app/) · [Frontend](https://github.com/Rupokhossain/fixitnow-frontend) · [Backend](https://github.com/Rupokhossain/fixitnow-backend)
 
-### 🛒 BSB — Full-Stack Web App
-[BSB কী করে, এক লাইনে]
-**Stack:** Next.js · Node.js · Prisma · PostgreSQL
-🔗 [Live](BSB_LIVE_LINK) · [Frontend](https://github.com/Rupokhossain/bsb-nextjs) · [Backend](https://github.com/Rupokhossain/bsb-backend)
+---
 
-### 🏬 [Multi-Vendor Commerce API](https://github.com/Rupokhossain/multi-vendor-Backend)
-[এই backend কী কী করে, যেমন vendor management, orders, payments ইত্যাদি, যেটা সত্যিই আছে সেটাই লেখো]
-**Stack:** [তোমার stack]
+### 🏗️ [Nirman BSB](https://bsb-nextjs.vercel.app/) — Steel Construction & Engineering Website
+Corporate website for Bangladesh Steel Builders Ltd.'s Nirman BSB wing — structural engineering, rooftop architecture, steel duplex homes and pre-engineered steel buildings, with services, process and project showcase.
+**Stack:** Next.js · TypeScript · Node.js · Prisma · PostgreSQL
+🔗 [Live](https://bsb-nextjs.vercel.app/) · [Frontend](https://github.com/Rupokhossain/bsb-nextjs) · [Backend](https://github.com/Rupokhossain/bsb-backend)
+
+---
+
+### 🛒 [Nexus-Market](https://github.com/Rupokhossain/multi-vendor-Backend) — Multi-Vendor E-Commerce API
+Modular REST API for a multi-vendor marketplace — vendor stores, product variants, multi-vendor checkout, orders, payments, courier, reviews and payouts.
+**Stack:** Node.js · Express 5 · TypeScript · PostgreSQL · Prisma 7 · Redis
+🔗 [Backend](https://github.com/Rupokhossain/multi-vendor-Backend) · [Frontend](https://github.com/Rupokhossain/multi-vendor-frontend)
 
 
 ## 📌 Current Focus
