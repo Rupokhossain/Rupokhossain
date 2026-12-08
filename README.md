@@ -38,9 +38,8 @@ Corporate website for Bangladesh Steel Builders Ltd.'s Nirman BSB wing — struc
 
 ### 🛒 [Nexus-Market](https://github.com/Rupokhossain/multi-vendor-Backend) — Multi-Vendor E-Commerce API
 Modular REST API for a multi-vendor marketplace — vendor stores, product variants, multi-vendor checkout, orders, payments, courier, reviews and payouts.
-**Stack:** Node.js · Express 5 · TypeScript · PostgreSQL · Prisma 7 · Redis
-🔗 [Backend](https://github.com/Rupokhossain/multi-vendor-Backend) · [Frontend](https://github.com/Rupokhossain/multi-vendor-frontend)
-
+**Stack:** Node.js · Express · TypeScript · PostgreSQL · Prisma · Redis
+🔗 [Backend](https://github.com/Rupokhossain/multi-vendor-Backend)
 
 ## 📌 Current Focus
 - 🤖 Building full-stack applications with AI-assisted development using Claude Code, ChatGPT and Antigravity
